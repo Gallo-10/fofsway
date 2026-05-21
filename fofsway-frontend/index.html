@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fofsway - Lanches Prontos</title>
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/lanches.css">
+</head>
+<body>
+  <div id="header-container"></div>
+  
+  <main class="main">
+    <h2 class="page-title">Lanches Prontos</h2>
+    <div id="lanches-container" class="cards-grid">
+      <div class="loading">Carregando lanches...</div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.9.0/dist/axios.min.js"></script>
+  <script src="assets/js/lib/api.js"></script>
+  <script src="assets/js/lib/utils.js"></script>
+  <script src="assets/components/header/header.js" data-active="lanches"></script>
+  <script src="assets/components/toast/toast.js"></script>
+  <script src="assets/js/services/pedido.js"></script>
+  <script src="assets/js/services/pedidos.js"></script>
+  <script src="assets/js/pages/lanches.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fofsway - Pedidos</title>
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/pedidos.css">
+</head>
+<body>
+  <div id="header-container"></div>
+  
+  <main class="main">
+    <h2 class="page-title">Histórico de Pedidos</h2>
+    
+    <div id="orders-container" class="orders-list">
+      <div class="loading">Carregando pedidos...</div>
+    </div>
+
+    <div id="orders-empty" class="empty-state" style="display:none">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/>
+        <rect x="9" y="3" width="6" height="4" rx="1"/>
+        <path d="M9 14l2 2 4-4"/>
+      </svg>
+      <p>Nenhum pedido realizado ainda</p>
+      <a href="index.html" class="btn btn-primary" style="margin-top: 1rem; width: auto; display: inline-flex;">Fazer Primeiro Pedido</a>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.9.0/dist/axios.min.js"></script>
+  <script src="assets/js/lib/api.js"></script>
+  <script src="assets/js/lib/utils.js"></script>
+  <script src="assets/components/header/header.js" data-active="pedidos"></script>
+  <script src="assets/components/toast/toast.js"></script>
+  <script src="assets/js/services/pedido.js"></script>
+  <script src="assets/js/services/pedidos.js"></script>
+  <script src="assets/js/pages/pedidos.js"></script>
+</body>
+</html>

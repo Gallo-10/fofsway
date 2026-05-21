@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fofsway - Carrinho</title>
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/carrinho.css">
+</head>
+<body>
+  <div id="header-container"></div>
+  
+  <main class="main">
+    <div class="cart-container">
+      <h2 class="page-title">Carrinho</h2>
+      
+      <div id="cart-items">
+        <div class="loading">Carregando carrinho...</div>
+      </div>
+
+      <div class="cart-summary" id="cart-summary" style="display:none">
+        <div class="fidelidade-section" id="fidelidade-section">
+          <div class="fidelidade-info">
+            <div class="fidelidade-dots" id="fidelidade-dots">
+              <span class="fidelidade-dot"></span>
+              <span class="fidelidade-dot"></span>
+              <span class="fidelidade-dot"></span>
+              <span class="fidelidade-dot"></span>
+              <span class="fidelidade-dot"></span>
+            </div>
+            <span class="fidelidade-status" id="fidelidade-status">0/5 pontos</span>
+          </div>
+        </div>
+        <div class="cart-total">
+          <span>Total</span>
+          <span id="cart-total-value">R$ 0,00</span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="cliente-nome">Nome do Cliente *</label>
+          <input type="text" id="cliente-nome" class="form-input" placeholder="Digite seu nome">
+        </div>
+
+        <div class="cart-actions">
+          <button class="btn btn-danger" onclick="handleLimparCarrinho()">Limpar Carrinho</button>
+          <button class="btn btn-fidelidade" id="btn-resgatar-pontos" onclick="handleEnviarPedido(true)" disabled>Resgatar com Pontos</button>
+          <button class="btn btn-primary" onclick="handleEnviarPedido()">Enviar Pedido</button>
+        </div>
+      </div>
+
+      <div id="cart-empty" class="empty-state" style="display:none">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <p>Seu carrinho está vazio</p>
+        <a href="index.html" class="btn btn-primary" style="margin-top: 1rem; width: auto; display: inline-flex;">Ver Lanches</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.9.0/dist/axios.min.js"></script>
+  <script src="assets/js/lib/api.js"></script>
+  <script src="assets/js/lib/utils.js"></script>
+  <script src="assets/components/header/header.js" data-active="carrinho"></script>
+  <script src="assets/components/toast/toast.js"></script>
+  <script src="assets/js/services/pedido.js"></script>
+  <script src="assets/js/services/pedidos.js"></script>
+  <script src="assets/js/pages/carrinho.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fofsway - Montar Seu Lanche</title>
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/montar.css">
+</head>
+<body>
+  <div id="header-container"></div>
+
+  <main class="main">
+    <h2 class="page-title">Montar Seu Lanche</h2>
+
+    <div class="stepper" id="stepper"></div>
+
+    <div class="montagem-layout">
+      <div id="steps-container">
+        <div id="steps-content"></div>
+        <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+          <button class="btn btn-secondary" id="btn-prev" onclick="prevStep()" style="display:none">Anterior</button>
+          <button class="btn btn-primary" id="btn-next" onclick="nextStep()">Próximo</button>
+          <button class="btn btn-primary" id="btn-add-cart" onclick="handleAdicionarMontagem()" style="display:none">Inserir no Carrinho</button>
+        </div>
+      </div>
+
+      <div class="summary-panel">
+        <h3 class="summary-title">Resumo da Montagem</h3>
+        <ul class="summary-list" id="summary-list">
+          <li class="summary-item" style="color: var(--gray-500);">Nenhum item selecionado</li>
+        </ul>
+        <div class="summary-total">
+          <span>Total</span>
+          <span id="summary-total">R$ 0,00</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.9.0/dist/axios.min.js"></script>
+  <script src="assets/js/lib/api.js"></script>
+  <script src="assets/js/lib/utils.js"></script>
+  <script src="assets/components/header/header.js" data-active="montar"></script>
+  <script src="assets/components/toast/toast.js"></script>
+  <script src="assets/js/services/pedido.js"></script>
+  <script src="assets/js/services/pedidos.js"></script>
+  <script src="assets/js/pages/montar.js"></script>
+</body>
+</html>

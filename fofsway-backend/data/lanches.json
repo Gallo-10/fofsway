@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nome": "FofFrango Club", "preco": 28.90, "ingredientes": ["Frango", "Alface", "Tomate", "Maionese"], "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0yQrLth5UrV-0Bey64BrSrE9KO_nmo5sEOA&s" },
+  { "id": 2, "nome": "FofChipotle Especial", "preco": 28.90, "ingredientes": ["Frango", "Alface", "Tomate", "Maionese"], "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0yQrLth5UrV-0Bey64BrSrE9KO_nmo5sEOA&s" },
+  { "id": 3, "nome": "FofVeggie Supreme", "preco": 28.90, "ingredientes": ["Frango", "Alface", "Tomate", "Maionese"], "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0yQrLth5UrV-0Bey64BrSrE9KO_nmo5sEOA&s" }
+]

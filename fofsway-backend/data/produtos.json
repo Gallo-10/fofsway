@@ -1,0 +1,26 @@
+{
+  "obrigatorios": [
+    { "id": 1, "nome": "Pão", "preco": 3.00, "categoria": "Paes" },
+    { "id": 2, "nome": "Pão Australiano", "preco": 8.00, "categoria": "Paes" },
+    { "id": 3, "nome": "Pão Brioche", "preco": 5.00, "categoria": "Paes" },
+    { "id": 4, "nome": "Presunto", "preco": 4.00, "categoria": "Proteina" },
+    { "id": 5, "nome": "Hambúrguer de Frango", "preco": 10.00, "categoria": "Proteina" },
+    { "id": 6, "nome": "Hambúrguer Vegano", "preco": 12.00, "categoria": "Proteina" },
+    { "id": 7, "nome": "Hambúrguer", "preco": 12.00, "categoria": "Proteina" }
+  ],
+  "adicionais": [
+    { "id": 8, "nome": "Queijo", "preco": 3.00, "categoria": "Adicional" },
+    { "id": 9, "nome": "Alface", "preco": 1.50, "categoria": "Adicional" },
+    { "id": 10, "nome": "Tomate", "preco": 1.50, "categoria": "Adicional" },
+    { "id": 11, "nome": "Bacon", "preco": 3.00, "categoria": "Adicional" },
+    { "id": 12, "nome": "Ovo", "preco": 2.00, "categoria": "Adicional" },
+    { "id": 13, "nome": "Cebola Crisp", "preco": 2.00, "categoria": "Adicional" },
+    { "id": 14, "nome": "Jalapeño", "preco": 1.50, "categoria": "Adicional" }
+  ],
+  "temperos": [
+    { "id": 15, "nome": "Maionese", "preco": 0.50, "categoria": "Tempero" },
+    { "id": 16, "nome": "Ketchup", "preco": 0.50, "categoria": "Tempero" },
+    { "id": 17, "nome": "Mostarda", "preco": 0.50, "categoria": "Tempero" },
+    { "id": 18, "nome": "Maionese Verde", "preco": 0.50, "categoria": "Tempero" }
+  ]
+}
