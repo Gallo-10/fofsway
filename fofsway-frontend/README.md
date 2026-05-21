@@ -24,7 +24,26 @@ Acesse `http://localhost:3000`. O backend precisa estar rodando em `http://local
 
 ---
 
-## Requisitos atendidos
+## Requisitos atendidos pelo Frontend
+
+| # | Requisito | Onde está implementado |
+|---|-----------|----------------------|
+| 2 | JS puro, HTML, CSS, axios | `assets/js/lib/api.js` (axios CDN nos 4 HTMLs) |
+| 3 | Escolher lanche pré-definido e adicionar ao carrinho | `index.html` → `pages/lanches.js` → `POST /carrinho` |
+| 4 | Não permitir quantidade ≤ 0 + alerta | `services/pedido.js:50,60` + `pages/carrinho.js:handleUpdateQuantity` |
+| 5 | Criar lanche customizado (Montar lanche) | `montar.html` (stepper) → `pages/montar.js` |
+| 6 | Preencher itens obrigatórios (*) + alerta | `pages/montar.js:validateMontagem()` |
+| 7 | Única opção nos itens obrigatórios | `pages/montar.js:handleSelectOption()` (`multiSelect: false`) |
+| 8 | Adicionais/Temperos opcionais multi-seleção | Steps com `required: false` e `multiSelect: true` |
+| 9 | Validar ao clicar "Inserir no carrinho" | Validação em `handleAdicionarLanche` e `handleAdicionarMontagem` |
+| 10 | Botão "Limpar carrinho" esvazia | `pages/carrinho.js:handleLimparCarrinho()` → `DELETE /carrinho` |
+| 12 | "Enviar pedido" valida nome e carrinho | `pages/carrinho.js:handleEnviarPedido()` → `PUT /pedidos` |
+| 13 | Tela "Pedidos" mostra histórico | `pedidos.html` → `pages/pedidos.js` → `GET /pedidos` |
+| 14 | 6 funções no arquivo `pedido.js` | `services/pedido.js` — todas as 6 funções exigidas |
+| 15 | Funções adicionais no arquivo `pedidos.js` | `services/pedidos.js` — `getCarrinho`, `getLanches`, `getProdutos`, render functions, `getFidelidade` |
+| 18 | Selo Fidelidade (UI) | `pages/carrinho.js:renderFidelidade()` + botão "Resgatar com Pontos" + badge no histórico |
+
+---
 
 ### Requisito #2 — axios como cliente HTTP
 
